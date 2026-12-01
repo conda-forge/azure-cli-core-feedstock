@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: azure-cli-core
-  version: "2.93.0"
+  version: "2.94.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 518d3c452e762c0d508973552e94bf6bd18753e1a0f28ca17a7281ceefb2b204
+  sha256: 63b9ca67ad34d633faecc888ae2b59386772d8ed42ae30e385248e0dc671158d
 
 build:
   number: 0
